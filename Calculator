@@ -1,0 +1,21 @@
+first_num = int(input('Enter the first number: '))
+operation = input('Enter the operation: ')
+second_num = int(input('Enter the second number: '))
+solution = 0
+valid = True
+if second_num == 0 and operation == "/":
+    print("Cant divide by zero")
+    valid = False
+elif operation == "+":
+    solution = first_num + second_num
+elif operation == "-":
+    solution = first_num - second_num
+elif operation == "*":
+    solution = first_num * second_num
+elif operation == "/":
+    solution = first_num / second_num 
+else:
+    print("Invalid operation")    
+    valid = False
+if valid:
+    print(solution)
